@@ -66,7 +66,7 @@ This project simulates a real-world Active Directory attack scenario from initia
 
 ### 📸 Screenshots:
 ![joined](./screenshots/step5/joined.png)
-![Joined-Windows-10-domain](./screenshots/step5/Joined-Windows-10-domain.png)
+![Joined-Windows-10-domain](./screenshots/step5/Joined-Windows10-domain.png)
 
 ---
 
@@ -74,7 +74,7 @@ This project simulates a real-world Active Directory attack scenario from initia
 * Logged in using domain user
 
 ### 📸 Screenshots:
-![Logged-using -domainusers](./screenshots/step6/Logged-using-domainusers.png)
+![Logged-using -domainusers](./screenshots/step6/Logged-using -domainusers.png)
 
 ---
 
