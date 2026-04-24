@@ -74,7 +74,7 @@ This project simulates a real-world Active Directory attack scenario from initia
 * Logged in using domain user
 
 ### 📸 Screenshots:
-![Logged-using-domainusers](./screenshots/step6/Logged-using-domainusers.png)
+![Logged-using -domainusers](./screenshots/step6/Logged-using-domainusers.png)
 
 ---
 
