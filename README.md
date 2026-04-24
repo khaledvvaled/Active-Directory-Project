@@ -99,9 +99,9 @@ Import-Module .\PowerView.ps1
 ```
 
 ### 📸 Screenshots:
-![bypass-execution-policy-Imported-PowerView](./screenshots/step8/bypass-execution-policy-Imported-PowerView.png)
+![bypass-execution-policy-Imported-PowerView](./screenshots/step8/bypass-executionpolicy-Imported-PowerView.png)
 ![downloaded](./screenshots/step8/downloaded.png)
-![download-power-view](./screenshots/step8/download-power-view.png)
+![download-power-view](./screenshots/step8/download-powerview.png)
 ![execution-policy](./screenshots/step8/execution-policy.png)
 
 ---
